@@ -1,0 +1,8 @@
+{
+  "lake_root": "data/lake",
+  "reports_dir": "reports/metrics",
+  "bronze_events_path": "data/lake/bronze/events.jsonl",
+  "silver_events_path": "data/lake/silver/events.parquet",
+  "rejected_events_path": "data/lake/silver/rejected_events.parquet",
+  "gold_daily_summary_path": "data/lake/gold/daily_device_summary.parquet"
+}
